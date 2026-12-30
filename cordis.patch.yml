@@ -1,0 +1,3 @@
+- insert:
+    - id: subagent-reasoning-control
+      name: dsh-subagent-reasoning-control
